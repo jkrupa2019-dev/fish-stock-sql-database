@@ -1,2 +1,9 @@
 # fish-stock-sql-database
-SQL database of NOAA fish stock and landings data (Southeast Atlantic and Gulf) for practice and portfolio analysis.
+Practice database built from NOAA FishWatch and Stock SMART data.
+
+Tables: species, stock_assessments, landings.
+
+Skills: SQL (GROUP BY, CASE WHEN, JOINs), PostgreSQL/BigQuery.
+
+Status: in progress (Dec 2026).
+
